@@ -16,3 +16,4 @@ print("Smoke test passed")
 # feature work
 # Real change marker: 1787579348
 # Retest marker: full-flow-recheck
+# CI-DC-DEMO-PUB-1 e2e test: verified
